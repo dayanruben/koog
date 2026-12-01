@@ -7,7 +7,7 @@ exclude: true
 Ensure your environment and project meet the following requirements:
 
 - JDK 17+
-- Kotlin 2.2.0+
+- Kotlin 2.3.10+ on JVM, 2.4+ for JS, WasmJS and iOS
 - Gradle 8.0+ or Maven 3.8+
 # --8<-- [end:prerequisites]
 
@@ -19,10 +19,10 @@ Add the [Koog package](https://central.sonatype.com/artifact/ai.koog/koog-agents
     ``` kotlin title="build.gradle.kts"
     dependencies {
         // Stable
-        implementation("ai.koog:koog-agents:1.3.0")
+        implementation("ai.koog:koog-agents:1.4.0")
 
         // Beta
-        implementation("ai.koog:koog-agents-additions:1.3.0-beta")
+        implementation("ai.koog:koog-agents-additions:1.4.0-beta")
     }
     ```
 
@@ -31,10 +31,10 @@ Add the [Koog package](https://central.sonatype.com/artifact/ai.koog/koog-agents
     ``` groovy title="build.gradle"
     dependencies {
         // Stable
-        implementation 'ai.koog:koog-agents:1.3.0'
+        implementation 'ai.koog:koog-agents:1.4.0'
 
         // Beta
-        implementation 'ai.koog:koog-agents-additions:1.3.0-beta'
+        implementation 'ai.koog:koog-agents-additions:1.4.0-beta'
     }
     ```
 
@@ -46,14 +46,14 @@ Add the [Koog package](https://central.sonatype.com/artifact/ai.koog/koog-agents
         <dependency>
             <groupId>ai.koog</groupId>
             <artifactId>koog-agents-jvm</artifactId>
-            <version>1.3.0</version>
+            <version>1.4.0</version>
         </dependency>
 
         <!-- Beta -->
         <dependency>
             <groupId>ai.koog</groupId>
             <artifactId>koog-agents-additions-jvm</artifactId>
-            <version>1.3.0-beta</version>
+            <version>1.4.0-beta</version>
         </dependency>
     </dependency>
     ```

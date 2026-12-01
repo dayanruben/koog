@@ -85,7 +85,7 @@ Currently, the framework supports the JVM, JS, WasmJS and iOS targets.
 ### Requirements
 
 - JDK 17 or higher is required to use the framework on JVM.
-- Kotlin 2.3.10 or higher should be set explicitly in existing projects. Please check the [libs.versions.toml](gradle/libs.versions.toml) to know more about Kotlin dependencies (currently it uses kotlinx-coroutines 1.10.2, kotlinx-serialization 1.10.0 and kotlinx-datetime 0.7.1)
+- Kotlin 2.3.10 or higher is required on JVM, and Kotlin 2.4 or higher for JS, WasmJS and iOS. It should be set explicitly in existing projects. Please check the [libs.versions.toml](gradle/libs.versions.toml) to know more about Kotlin dependencies (currently it uses kotlinx-coroutines 1.10.2, kotlinx-serialization 1.10.0 and kotlinx-datetime 0.7.1)
 
 ### Gradle (Kotlin DSL)
 
@@ -93,8 +93,8 @@ Currently, the framework supports the JVM, JS, WasmJS and iOS targets.
 
     ```
     dependencies {
-        implementation("ai.koog:koog-agents:1.3.0")
-        implementation("ai.koog:koog-agents-additions:1.3.0-beta")
+        implementation("ai.koog:koog-agents:1.4.0")
+        implementation("ai.koog:koog-agents-additions:1.4.0-beta")
     }
     ```
 2. Make sure that you have `mavenCentral()` in the list of repositories.
@@ -104,8 +104,8 @@ Currently, the framework supports the JVM, JS, WasmJS and iOS targets.
 
     ```
     dependencies {
-        implementation 'ai.koog:koog-agents:1.3.0'
-        implementation 'ai.koog:koog-agents-additions:1.3.0-beta'
+        implementation 'ai.koog:koog-agents:1.4.0'
+        implementation 'ai.koog:koog-agents-additions:1.4.0-beta'
     }
     ```
 2. Make sure that you have `mavenCentral()` in the list of repositories.
@@ -117,12 +117,12 @@ Currently, the framework supports the JVM, JS, WasmJS and iOS targets.
     <dependency>
         <groupId>ai.koog</groupId>
         <artifactId>koog-agents-jvm</artifactId>
-        <version>1.3.0</version>
+        <version>1.4.0</version>
     </dependency>
     <dependency>
         <groupId>ai.koog</groupId>
         <artifactId>koog-agents-additions-jvm</artifactId>
-        <version>1.3.0-beta</version>
+        <version>1.4.0-beta</version>
     </dependency>
     ```
 2. Make sure that you have `mavenCentral` in the list of repositories.
